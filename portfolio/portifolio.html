@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+  
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">&lt;Dev<span>Ethereal</span> /&gt;</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle Theme">☀️ Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="container">
+    <section class="hero" id="about">
+      <span class="badge">Available for Opportunities</span>
+      <h1>Hi, I'm <span>Ethereal</span>.<br>Full-Stack Web Developer.</h1>
+      <p>
+        I build fast, accessible, and scalable web applications. 
+        Focused on clean architecture, responsive interfaces, and 
+        solving real-world problems with modern code.
+      </p>
+
+      <div class="cta-group">
+        <a href="#projects" class="btn viewMywork">View My Work</a>
+        <a href="#contact" class=" btn getintouch">Get In Touch</a>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title">Tech Stack</h2>
+      <p class="section-subtitle">Languages, frameworks, and tools I work with daily.</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3 / Tailwind</span>
+            <span class="tag">JavaScript (ES6+)</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">Python</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">REST & GraphQL</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>DevOps & Tools</h3>
+          <div class="tags">
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Linux</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">AWS / Vercel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Filter by category to explore selected builds.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="api">API / Tools</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="fullstack">
+          <div class="project-banner">TaskFlow App</div>
+          <div class="project-body">
+            <div>
+              <h3>Collaborative Task Manager</h3>
+              <p>Real-time kanban board with team workspaces, role permissions, and instant WebSocket updates.</p>
+            </div>
+            <div class="project-footer">
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank">Demo</a>
+                <a href="#" target="_blank">Code</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="frontend">
+          <div class="project-banner" style="background: linear-gradient(135deg, #059669, #10b981);">FinTrack UI</div>
+          <div class="project-body">
+            <div>
+              <h3>Personal Expense Dashboard</h3>
+              <p>Interactive analytics dashboard visualizing monthly spending, budgets, and savings goals.</p>
+            </div>
+            <div class="project-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">CSS Grid</span>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank">Demo</a>
+                <a href="#" target="_blank">Code</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="api">
+          <div class="project-banner" style="background: linear-gradient(135deg, #d97706, #f59e0b);">QuickURL API</div>
+          <div class="project-body">
+            <div>
+              <h3>URL Shortener & Analytics</h3>
+              <p>High-throughput link shortener with custom aliases, rate limiting, and click geo-tracking.</p>
+            </div>
+            <div class="project-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank">Demo</a>
+                <a href="#" target="_blank">Code</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Have a project in mind or want to collaborate? Send a message.</p>
+
+      <div class="contact-box">
+        <div>
+          <h3>Let's build something together.</h3>
+          <p style="color: var(--text-secondary); margin-top: 0.75rem;">
+            I'm currently open to freelance projects, consulting, and full-time engineering roles.
+          </p>
+          <button class="email-copy" id="copyEmailBtn" data-email="hello@yourdomain.com">
+            📋 Copy: yonasprosper267@gmail.com
+          </button>
+          <p id="copyFeedback" style="font-size: 0.85rem; color: var(--accent); margin-top: 0.5rem; height: 1.2rem;"></p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" style="font-size: 0.9rem; color: var(--accent);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ethereal. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="portfolio .js"></script>
+</body>
+</html>
